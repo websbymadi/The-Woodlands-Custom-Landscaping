@@ -1,0 +1,152 @@
+{
+  "theme": "light",
+  "archetype": "1_organic_earthy",
+  "archetype_variant": "luxury",
+  "colors": {
+    "background": {
+      "primary": "#F7F6F2",
+      "secondary": "#F0EFE9",
+      "glass": "rgba(247, 246, 242, 0.7)"
+    },
+    "text": {
+      "heading": "#1A1A1A",
+      "body": "#4A5568",
+      "accent": "#1A3622",
+      "inverse": "#F7F6F2"
+    },
+    "brand": {
+      "primary": "#1A3622",
+      "secondary": "#C29B70",
+      "accent": "#2C4C3B"
+    },
+    "surface": {
+      "card": "#FFFFFF",
+      "border": "rgba(26, 54, 34, 0.1)"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "'Cormorant Garamond', serif",
+      "body": "'Manrope', sans-serif"
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tight leading-none",
+      "h2": "text-4xl sm:text-5xl tracking-tight leading-none",
+      "h3": "text-2xl sm:text-3xl tracking-tight",
+      "body": "text-base sm:text-lg leading-relaxed",
+      "overline": "text-xs uppercase tracking-[0.2em] font-bold text-[#C29B70]"
+    }
+  },
+  "spacing_and_layout": {
+    "padding": {
+      "section": "py-24 sm:py-32 px-6 sm:px-12 lg:px-24",
+      "card": "p-8 sm:p-12",
+      "hero": "pt-40 pb-24 px-6 sm:px-12 lg:px-24"
+    },
+    "grid": {
+      "bento_marketing": "grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12"
+    },
+    "border_radius": "rounded-none"
+  },
+  "components": {
+    "navigation": {
+      "style": "glassmorphism",
+      "classes": "fixed top-0 w-full z-50 backdrop-blur-xl bg-[#F7F6F2]/70 border-b border-[#1A3622]/10 transition-all duration-300 py-4 px-6 sm:px-12 lg:px-24 flex justify-between items-center"
+    },
+    "buttons": {
+      "primary": "bg-[#1A3622] text-[#F7F6F2] px-8 py-4 text-sm uppercase tracking-widest hover:bg-[#2C4C3B] transition-colors duration-300",
+      "secondary": "border border-[#1A3622] text-[#1A3622] px-8 py-4 text-sm uppercase tracking-widest hover:bg-[#1A3622] hover:text-[#F7F6F2] transition-colors duration-300"
+    },
+    "cards": {
+      "service_card": "bg-white border border-[#1A3622]/10 p-8 sm:p-12 hover:-translate-y-1 hover:shadow-xl transition-all duration-300 group cursor-pointer flex flex-col justify-between h-full"
+    },
+    "form": {
+      "input": "w-full border-b border-[#1A3622]/20 bg-transparent py-4 focus:outline-none focus:border-[#1A3622] transition-colors rounded-none placeholder:text-[#4A5568]/50 text-[#1A1A1A]"
+    }
+  },
+  "motion": {
+    "libraries_required": [
+      "@studio-freight/lenis",
+      "framer-motion"
+    ],
+    "animations": {
+      "fade_up": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.8, "ease": [0.16, 1, 0.3, 1] }
+      },
+      "stagger": {
+        "staggerChildren": 0.1
+      }
+    }
+  },
+  "icons": {
+    "library": "@phosphor-icons/react",
+    "style": "duotone"
+  },
+  "media": {
+    "images": [
+      {
+        "category": "hero",
+        "description": "Premium luxury garden, wide angle",
+        "url": "https://static.prod-images.emergentagent.com/jobs/f4d5b7dc-15fa-4818-b26d-bd1381a85c50/images/f6acc8931369f7cf08587d79ac63892966bd50f09db55c155add722951bf3081.png"
+      },
+      {
+        "category": "services",
+        "subcategory": "hardscaping",
+        "description": "Elegant stone retaining wall and hardscape",
+        "url": "https://static.prod-images.emergentagent.com/jobs/f4d5b7dc-15fa-4818-b26d-bd1381a85c50/images/8f609a063223a61898d03a692fb4ea458cb934f9d6eb8e634abdc3420a084a95.png"
+      },
+      {
+        "category": "services",
+        "subcategory": "flower_bed_construction",
+        "description": "Luxury outdoor patio and flower bed",
+        "url": "https://static.prod-images.emergentagent.com/jobs/f4d5b7dc-15fa-4818-b26d-bd1381a85c50/images/e7b5d211de76eef7ebbb1f12e7a0da8b3df0043af96f1c1acc8ccb0697aa68a2.png"
+      },
+      {
+        "category": "services",
+        "subcategory": "planting",
+        "description": "Red and white flower garden",
+        "url": "https://images.unsplash.com/photo-1597201278257-3687be27d954?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBnYXJkZW4lMjBsYW5kc2NhcGluZ3xlbnwwfHx8fDE3Nzk3OTgyNDR8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "gallery",
+        "description": "Large green lawn with bushes",
+        "url": "https://images.unsplash.com/photo-1668120089662-42642838cfef?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBnYXJkZW4lMjBsYW5kc2NhcGluZ3xlbnwwfHx8fDE3Nzk3OTgyNDR8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "gallery",
+        "description": "Brick mansion lawn",
+        "url": "https://images.pexels.com/photos/8143683/pexels-photo-8143683.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "category": "about",
+        "description": "Gardener trimming greenery",
+        "url": "https://images.pexels.com/photos/4920288/pexels-photo-4920288.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "category": "gallery",
+        "description": "Manicured estate aerial",
+        "url": "https://images.pexels.com/photos/3280078/pexels-photo-3280078.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "category": "services",
+        "subcategory": "tree_work",
+        "description": "Man using grass cutter/trimming trees",
+        "url": "https://images.pexels.com/photos/4920293/pexels-photo-4920293.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ],
+    "image_treatment": {
+      "hero_overlay": "bg-black/30",
+      "borders": "rounded-none"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use pure HTML/Tailwind for layouts, heavily customize Shadcn for forms/inputs.",
+    "Do not use border-radius for components, keep it sharp and elegant (rounded-none).",
+    "Integrate Cormorant Garamond for all headings and Manrope for body text via Google Fonts.",
+    "Add @studio-freight/lenis for smooth scrolling in App.js.",
+    "Use framer-motion for subtle fade-ups and parallax effects on images.",
+    "Data-testid is mandatory on all interactive elements (buttons, nav links, form inputs)."
+  ]
+}
